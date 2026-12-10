@@ -1,0 +1,26 @@
+# My Notes App
+
+## About the Project
+My Notes App is a simple and user-friendly web application that helps users create, manage, and organize their notes in one place.
+
+## Features
+- Create new notes.
+- View saved notes.
+- Edit existing notes.
+- Delete unwanted notes.
+- Simple and user-friendly interface.
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- React (if used in your project)
+
+## Purpose
+The purpose of this project is to practice web development concepts and build a useful note-taking application.
+
+## Author
+Gagan Gt
+
+## GitHub Repository
+My Notes App
