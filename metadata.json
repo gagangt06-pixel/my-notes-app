@@ -1,0 +1,6 @@
+{
+  "name": "My Notes",
+  "description": "A modern, responsive personal notes dashboard with search, editing, and localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
